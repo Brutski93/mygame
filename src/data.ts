@@ -1,5 +1,11 @@
 class Armor {
-  constructor(name, type, armorClass, noise, price) {
+  name: string;
+  type: string;
+  armorClass: number;
+  noise: boolean;
+  price: number;
+
+  constructor(name: string, type: string, armorClass: number, noise: boolean, price: number) {
     this.name = name;
     this.type = type;
     this.armorClass = armorClass;
@@ -9,13 +15,21 @@ class Armor {
 }
 
 class Stats {
-  constructor(strength, dexterity, constitution, intelligence, wisdom, charisma) {
-    this.strength = strength;
-    this.dexterity = dexterity;
-    this.constitution = constitution;
-    this.intelligence = intelligence;
-    this.wisdom = wisdom;
-    this.charisma = charisma;
+  strength: number;
+  dexterity: number;
+  constitution: number;
+  intelligence: number;
+  wisdom: number;
+  charisma: number;
+
+  constructor(...arr: number[]) {
+    let i = 0;
+    this.strength = arr[i++];
+    this.dexterity = arr[i++];
+    this.constitution = arr[i++];
+    this.intelligence = arr[i++];
+    this.wisdom = arr[i++];
+    this.charisma = arr[i++];
   }
 }
 
@@ -84,7 +98,7 @@ class Monster {
 
 // DATA
 
-const allArmor = {};
+const allArmor: { string: Armor} = {};
 
 allArmor.armor_light_1 = new Armor('Стёганый Доспех', 'light', 11, true, 5);
 allArmor.armor_light_2 = new Armor('Кожаный Доспех', 'light', 11, false, 10);
