@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: 0;
+  outline: 0;
+  text-decoration: none;
+  list-style: none;
+}
+:root {
+  --main: rgb(232, 241, 94);
+}
+body {
+  background-color: black;
+  color: var(--main);
+  font-size: 24px;
+}
+main {
+  margin: 50px auto;
+  max-width: 1024px;
+  min-width: 1024px;
+  min-height: 80vh;
+  border: 1px var(--main) solid;
+}
